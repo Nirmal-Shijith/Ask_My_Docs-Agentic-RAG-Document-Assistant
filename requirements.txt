@@ -1,0 +1,9 @@
+sentence-transformers
+qdrant-client
+Whoosh
+tiktoken
+pdfplumber
+python-docx
+beautifulsoup4
+PyQt5
+python-dotenv
