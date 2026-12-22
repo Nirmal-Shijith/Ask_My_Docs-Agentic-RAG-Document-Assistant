@@ -1,4 +1,4 @@
-# AskMyDocs — Agentic RAG Document Assistant
+# AskMyDocs : Agentic RAG Document Assistant
 
 A local desktop application for querying PDF, DOCX, HTML, and TXT documents using hybrid retrieval (Qdrant vector search + Whoosh full-text index), cross-encoder reranking, and a local Ollama LLM with source citations.
 
